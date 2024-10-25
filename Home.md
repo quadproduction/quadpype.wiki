@@ -9,7 +9,7 @@
 
 ## 🌟 **Key Features**
 
-- **Centralized Project Management**: Track versions, manage teams, and organize assets in one accessible hub.
+- **Centralized Project Management**: QuadPype is linked to Kitsu to optimise the project management. (… ) 
 - **Integration with Software**: Compatible with major digital content creation tools (…)
 - **Remote Access Capabilities**: Enables collaboration from the studio or from home.
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
