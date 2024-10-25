@@ -22,35 +22,25 @@
 
 You are… 
 
-- **Artist**: link to 
+- **Artist** : link to 
 
-- **Project Manager**: link to
+- **Project Manager** : link to
 
-- **Developper**: link to
+- **Developper** : link to
 
 
 > 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
 
 ___
 
-## 🏢 **Supported Setups**
+## 🏢 **Setups**
 
 QuadPype adapts to different organizational setups:
 
-- **Single Location**: Ideal for teams working in a single location.
-- **Distributed Team**: Supports secure remote access, synchronizing data with the main server.
-- **Cloud Integration**: Fully remote teams can benefit from flexible, scalable cloud storage options.
+- **Setup**: version windows / Linux / Mac etc 
+- **Softwares**: TVpaint Maya etc etc 
+- **Remote**: Fully remote teams members can benefit from … 
 
 ---
 
-## 📄 **Resources**
-
-- **User Guide**: [ProjectX User Documentation](https://docs.projectx.io/user)
-- **Admin Guide**: [Setup Guide](https://docs.projectx.io/admin)
-- **API & Development**: [API Documentation](https://docs.projectx.io/api)
-
-For further support, join the [ProjectX community forum](https://community.projectx.io) or contact our support team.
-
----
-
-> **Need Help?** This documentation provides a quick start to get you up and running with ProjectX. For advanced configurations, consult (Ben, Hadrien…)
+> **Need Help?** This documentation provides a quick start to get you up and running QuadPype. For advanced configurations, consult (Ben, Hadrien…)
