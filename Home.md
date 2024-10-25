@@ -18,37 +18,24 @@
 
 ---
 
-## 🚀 **Artist : Getting Started**
+## 🚀 **Getting Started**
 
-1. **Download ProjectX**: Access the [download page](https://projectx.io/download) for the latest version compatible with your operating system (Windows, macOS, Linux).
-2. **Install ProjectX**: Follow the quick installation guide for your platform.
-3. **Initial Setup**: Configure essential settings and start organizing your projects.
+You are… 
 
-> 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
+- **Artist**: link to 
 
----
+- **Project Manager**: link to
 
-## 🚀 **Project Manager : Getting Started**
+- **Developper**: link to
 
-1. **Download ProjectX**: Access the [download page](https://projectx.io/download) for the latest version compatible with your operating system (Windows, macOS, Linux).
-2. **Install ProjectX**: Follow the quick installation guide for your platform.
-3. **Initial Setup**: Configure essential settings and start organizing your projects.
 
 > 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
 
----
-
-## 🖥️ **Dev : Getting started**
-
-- **ProjectX Server**: The platform's core, centralizing project data and user information.
-- **ProjectX Client**: Dedicated application for artists, providing local access to publishing tools and version tracking.
-- **Web Portal**: Online interface allowing managers to oversee projects without needing to install the ProjectX client.
-
----
+___
 
 ## 🏢 **Supported Setups**
 
-ProjectX adapts to different organizational setups:
+QuadPype adapts to different organizational setups:
 
 - **Single Location**: Ideal for teams working in a single location.
 - **Distributed Team**: Supports secure remote access, synchronizing data with the main server.
@@ -56,7 +43,7 @@ ProjectX adapts to different organizational setups:
 
 ---
 
-## 📄 **Documentation Resources**
+## 📄 **Resources**
 
 - **User Guide**: [ProjectX User Documentation](https://docs.projectx.io/user)
 - **Admin Guide**: [Setup Guide](https://docs.projectx.io/admin)
