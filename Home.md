@@ -14,10 +14,11 @@
 - **Integration with Software**: Compatible with major digital content creation tools (…)
 - **Remote Access Capabilities**: Enables collaboration from the studio or from home.
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
+- **Last Version** (…)
 
 ---
 
-## 🚀 **Getting Started**
+## 🚀 **Artist : Getting Started**
 
 1. **Download ProjectX**: Access the [download page](https://projectx.io/download) for the latest version compatible with your operating system (Windows, macOS, Linux).
 2. **Install ProjectX**: Follow the quick installation guide for your platform.
@@ -27,7 +28,17 @@
 
 ---
 
-## 🖥️ **Core Components**
+## 🚀 **Project Manager : Getting Started**
+
+1. **Download ProjectX**: Access the [download page](https://projectx.io/download) for the latest version compatible with your operating system (Windows, macOS, Linux).
+2. **Install ProjectX**: Follow the quick installation guide for your platform.
+3. **Initial Setup**: Configure essential settings and start organizing your projects.
+
+> 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
+
+---
+
+## 🖥️ **Dev : Getting started**
 
 - **ProjectX Server**: The platform's core, centralizing project data and user information.
 - **ProjectX Client**: Dedicated application for artists, providing local access to publishing tools and version tracking.
@@ -55,4 +66,4 @@ For further support, join the [ProjectX community forum](https://community.proje
 
 ---
 
-> **Need Help?** This documentation provides a quick start to get you up and running with ProjectX. For advanced configurations, consult our [full documentation](https://docs.projectx.io).
+> **Need Help?** This documentation provides a quick start to get you up and running with ProjectX. For advanced configurations, consult (Ben, Hadrien…)
