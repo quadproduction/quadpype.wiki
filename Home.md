@@ -15,6 +15,16 @@
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
 - **Last Version** (…)
 
+___
+
+## 🏢 **Setups**
+
+QuadPype adapts to different organizational setups:
+
+- **Setup**: version windows / Linux / Mac etc 
+- **Softwares**: TVpaint Maya etc etc 
+- **Remote**: Fully remote teams members can benefit from … 
+
 ---
 
 ## 🚀 **Getting Started**
@@ -31,15 +41,5 @@ You are…
 > 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
 
 ___
-
-## 🏢 **Setups**
-
-QuadPype adapts to different organizational setups:
-
-- **Setup**: version windows / Linux / Mac etc 
-- **Softwares**: TVpaint Maya etc etc 
-- **Remote**: Fully remote teams members can benefit from … 
-
----
 
 > **Need Help?** This documentation provides a quick start to get you up and running QuadPype. For advanced configurations, consult (Ben, Hadrien…)
