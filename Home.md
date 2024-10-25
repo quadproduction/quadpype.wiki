@@ -31,14 +31,11 @@ QuadPype adapts to different organizational setups:
 
 You are… 
 
-- **Artist** : link to 
+- **User** : link to the documentation for the users, artists and coordinators.
 
-- **Project Manager** : link to
+- **Admin** : link to the documentation for the QuadPype studio setup, configuration and management. 
 
-- **Developper** : link to
-
-
-> 💡 **Tip**: Ensure users have necessary administrative rights to install ProjectX on shared machines.
+- **Developer** : link to technical documentation for developers (and TD?)
 
 ___
 
