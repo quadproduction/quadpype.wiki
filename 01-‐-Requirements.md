@@ -2,7 +2,7 @@
 
 To use **QuadPype** two elements **accessible by ALL your users** are mandatory :
 
-### 1. MongoDB Instance
+### MongoDB Instance
 
 A MongoDB instance need to run 24/7, It's the keystone element. Its store your projects info, published elements info, **QuadPype** settings (studio, projects, users), ...
 
@@ -20,7 +20,7 @@ _The elements surrounded by `<>` need to be replaced._
 
 **NOTE: The `<username>:<password>` is highly recommended but not mandatory**
 
-### 2. Network Read/Write Storage
+### Network Read/Write Storage
 
 Storing and accessing the projects with all the files produced by the artists require a server accessible to all the machines (local and remote) using **QuadPype**.
 
