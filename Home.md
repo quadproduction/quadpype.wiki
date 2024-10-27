@@ -10,7 +10,7 @@
 ## 🌟 **Key Features**
 
 - **Centralized Project Management**: **QuadPype** is linked to your production tracker to optimise the project management and centralized the information.
-- **Integration with Softwares**: Compatible with major digital content creation tools (DCC), [see integrations]().
+- **Integration with Softwares**: Compatible with major digital content creation tools (DCC), [see integrations](#-integrations).
 - **Remote Access Capabilities**: Enables collaboration from the studio, from home and ease the way to collaborate with other entities around the world.
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
 - **Active Development**: The solution is actively maintained by the Quad's [Developer Team]().
@@ -55,7 +55,7 @@ flowchart LR;
 As you can see by the diagram above, **QuadPype** is the result of the collaborative effort of dozens of people one a common goal to create a good pipeline solution. In keeping with this spirit, all contributions are encouraged, either by reporting [Issues](https://github.com/quadproduction/quadpype/issues) or creating [Pull Requests](https://github.com/quadproduction/quadpype/pulls) to improve the solution.
 
 > [!NOTE]
-> If you have development skills or want to try debugging **QuadPype** by yourself, check the [Developer Documentation]().
+> If you have development skills or want to try debugging **QuadPype** by yourself, check the [Developer Documentation](https://github.com/quadproduction/quadpype/wiki/07-%E2%80%90-Development).
 
 
 ## 📑 License
