@@ -15,7 +15,7 @@
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
 - **Active Development**: The solution is actively maintained by the Quad's [Developer Team]().
 
-## :jigsaw: **Integrations**
+## 🧩 **Integrations**
 
 QuadPype adapts to different organizational setups and is integrated in the following products:
 
@@ -25,13 +25,13 @@ QuadPype adapts to different organizational setups and is integrated in the foll
 
 <div align="center">
 
-| <h3>:busts_in_silhouette: User</h3> | <h3>:woman_office_worker: Studio Admin</h3> | <h3>:technologist: Developer / TD</h3> |
+| <h3>👥 User</h3> | <h3>👩‍💼 Studio Admin</h3> | <h3>🧑‍💻 Developer / TD</h3> |
 | :--: | :-----------: | :------------: |
 | [<img src="https://github.com/user-attachments/assets/295da0c5-cac9-45d3-85cb-8ce18fb53699" width="200" alt="Documentation for Users, Artists and Coordinators" />]() | [<img src="https://github.com/user-attachments/assets/4d01e129-a287-4f42-8a78-19001a68eff2" width="200" alt="Global Configuration and Project Management" />]() | [<img src="https://github.com/user-attachments/assets/84bb8c95-7ea3-4d94-b2ef-f3a296fbc0e2" width="200" alt="Technical Documentation" />]() |
 
 </div>
 
-## :scroll: **History**
+## 📜 **History**
 
 **QuadPype** is the updated and maintained successor of [**OpenPype**](https://github.com/ynput/OpenPype). The core maintainers of **OpenPype** have decided to create a new product called **AYON**, but this solution seems to us over-complexify the goal of a simple to install, setup, configure and use pipeline solution. This is why we decided to create this repository.
 
@@ -50,7 +50,7 @@ flowchart LR;
 
 ```
 
-## :building_construction: Contributing
+## 🏗️ Contributing
 
 As you can see by the diagram above, **QuadPype** is the result of the collaborative effort of dozens of people one a common goal to create a good pipeline solution. In keeping with this spirit, all contributions are encouraged, either by reporting [Issues](https://github.com/quadproduction/quadpype/issues) or creating [Pull Requests](https://github.com/quadproduction/quadpype/pulls) to improve the solution.
 
@@ -58,6 +58,6 @@ As you can see by the diagram above, **QuadPype** is the result of the collabora
 > If you have development skills or want to try debugging **QuadPype** by yourself, check the [Developer Documentation]().
 
 
-## :bookmark_tabs: License
+## 📑 License
 
 The project is under the [MIT License](https://github.com/quadproduction/quadpype/blob/main/LICENSE)
