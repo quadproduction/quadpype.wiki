@@ -52,7 +52,7 @@ flowchart LR;
 
 ## 🏗️ Contributing
 
-As you can see by the diagram above, **QuadPype** is the result of the collaborative effort of dozens of people one a common goal to create a good pipeline solution. In keeping with this spirit, all contributions are encouraged, either by reporting [Issues](https://github.com/quadproduction/quadpype/issues) or creating [Pull Requests](https://github.com/quadproduction/quadpype/pulls) to improve the solution.
+As you can see by the diagram above, **QuadPype** is the result of the collaborative effort of dozens of people with the common goal to create a good pipeline solution. In keeping with this spirit, all contributions are encouraged, either by reporting [Issues](https://github.com/quadproduction/quadpype/issues) or creating [Pull Requests](https://github.com/quadproduction/quadpype/pulls) to improve the solution.
 
 > [!NOTE]
 > If you have development skills or want to try debugging **QuadPype** by yourself, check the [Developer Documentation](https://github.com/quadproduction/quadpype/wiki/07-%E2%80%90-Development).
