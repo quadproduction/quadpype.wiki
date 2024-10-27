@@ -60,4 +60,4 @@ As you can see by the diagram above, **QuadPype** is the result of the collabora
 
 ## 📑 License
 
-The project is under the [MIT License](https://github.com/quadproduction/quadpype/blob/main/LICENSE)
+The project is under the [MIT License](https://github.com/quadproduction/quadpype/blob/main/LICENSE).
