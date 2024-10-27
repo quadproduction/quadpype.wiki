@@ -13,7 +13,7 @@
 - **Integration with Softwares**: Compatible with major digital content creation tools (DCC), [see integrations](#-integrations).
 - **Remote Access Capabilities**: Enables collaboration from the studio, from home and ease the way to collaborate with other entities around the world.
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
-- **Active Development**: The solution is actively maintained by the Quad's [Developer Team]().
+- **Active Development**: The solution is actively maintained by the Quad's [Developer Team](https://github.com/quadproduction/quadpype/wiki/08-%E2%80%90-Maintainers).
 
 ## 🧩 **Integrations**
 
