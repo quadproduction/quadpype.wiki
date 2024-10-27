@@ -3,40 +3,61 @@
 
 # Welcome to the QuadPype Documentation
 
-**QuadPype** is an open source comprehensive platform designed to streamline and structure studio workflows for all kind of productions (2D, 3D, VFX, …). Whether you're an artist, developer, or project manager, QuadPype provides the tools you need to simplify and enhance digital content creation.
+**QuadPype** is an open source comprehensive solution designed to streamline and structure studio workflows for all kind of productions (2D, 3D, VFX, …). Whether you're an artist, developer, or project manager, QuadPype provides the tools you need to simplify and enhance digital content creation.
 
 ---
 
 ## 🌟 **Key Features**
 
-- **Centralized Project Management**: QuadPype is linked to Kitsu to optimise the project management. (… ) 
-- **Integration with Software**: Compatible with major digital content creation tools (…)
-- **Remote Access Capabilities**: Enables collaboration from the studio or from home.
+- **Centralized Project Management**: **QuadPype** is linked to your production tracker to optimise the project management and centralized the information.
+- **Integration with Softwares**: Compatible with major digital content creation tools (DCC), [see integrations]().
+- **Remote Access Capabilities**: Enables collaboration from the studio, from home and ease the way to collaborate with other entities around the world.
 - **Modular Design with Extensions**: Customize QuadPype by adding modules for additional functionality tailored to your needs.
-- **Last Version** (…)
+- **Active Development**: The solution is actively maintained by the Quad's [Developer Team]().
 
-___
+## :jigsaw: **Integrations**
 
-## 🏢 **Setups**
-
-QuadPype adapts to different organizational setups:
-
-- **Setup**: version windows / Linux / Mac etc 
-- **Softwares**: TVpaint Maya etc etc 
-- **Remote**: Fully remote teams members can benefit from … 
-
----
+QuadPype adapts to different organizational setups and is integrated in the following products:
 
 ## 🚀 **Getting Started**
 
-You are… 
+***You are a …*** 
 
-- **User** : link to the documentation for the users, artists and coordinators.
+<div align="center">
 
-- **Admin** : link to the documentation for the QuadPype studio setup, configuration and management. 
+| <h3>:busts_in_silhouette: User</h3> | <h3>:woman_office_worker: Studio Admin</h3> | <h3>:technologist: Developer / TD</h3> |
+| :--: | :-----------: | :------------: |
+| [<img src="https://github.com/user-attachments/assets/295da0c5-cac9-45d3-85cb-8ce18fb53699" width="200" alt="Documentation for Users, Artists and Coordinators" />]() | [<img src="https://github.com/user-attachments/assets/4d01e129-a287-4f42-8a78-19001a68eff2" width="200" alt="Global Configuration and Project Management" />]() | [<img src="https://github.com/user-attachments/assets/84bb8c95-7ea3-4d94-b2ef-f3a296fbc0e2" width="200" alt="Technical Documentation" />]() |
 
-- **Developer** : link to technical documentation for developers (and TD?)
+</div>
 
-___
+## :scroll: **History**
 
-> **Need Help?** This documentation provides a quick start to get you up and running QuadPype. For advanced configurations, consult (Ben, Hadrien…)
+**QuadPype** is the updated and maintained successor of [**OpenPype**](https://github.com/ynput/OpenPype). The core maintainers of **OpenPype** have decided to create a new product called **AYON**, but this solution seems to us over-complexify the goal of a simple to install, setup, configure and use pipeline solution. This is why we decided to create this repository.
+
+But **OpenPype** isn't the starting point of this pipeline solution, a lot of people have worked on multiple open source projects to get to the point we are today.
+
+These are the projects that leads us to create **QuadPype**:
+
+```mermaid
+flowchart LR;
+    style D fill:#2381A0,color:#FFF;
+    A@{ shape: doc, label: "<a title="Pyblish" href="https://github.com/pyblish">Pyblish</a><br>2014" };
+    B@{ shape: doc, label: "<a title="Avalon" href="https://github.com/getavalon">Avalon</a><br>2016" };
+    C@{ shape: doc, label: "<a title="OpenPype" href="https://github.com/ynput/OpenPype">OpenPype</a><br>2018" };
+    D@{ shape: doc, label: "**QuadPype**<br>2024" };
+    A-->B-->C-->D;
+
+```
+
+## :building_construction: Contributing
+
+As you can see by the diagram above, **QuadPype** is the result of the collaborative effort of dozens of people one a common goal to create a good pipeline solution. In keeping with this spirit, all contributions are encouraged, either by reporting [Issues](https://github.com/quadproduction/quadpype/issues) or creating [Pull Requests](https://github.com/quadproduction/quadpype/pulls) to improve the solution.
+
+> [!NOTE]
+> If you have development skills or want to try debugging **QuadPype** by yourself, check the [Developer Documentation]().
+
+
+## :bookmark_tabs: License
+
+The project is under the [MIT License](https://github.com/quadproduction/quadpype/blob/main/LICENSE)
