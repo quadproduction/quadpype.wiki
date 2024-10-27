@@ -27,7 +27,7 @@ QuadPype adapts to different organizational setups and is integrated in the foll
 
 | <h3>👥 User</h3> | <h3>👩‍💼 Studio Admin</h3> | <h3>🧑‍💻 Developer / TD</h3> |
 | :--: | :-----------: | :------------: |
-| [<img src="https://github.com/user-attachments/assets/295da0c5-cac9-45d3-85cb-8ce18fb53699" width="200" alt="Documentation for Users, Artists and Coordinators" />]() | [<img src="https://github.com/user-attachments/assets/4d01e129-a287-4f42-8a78-19001a68eff2" width="200" alt="Global Configuration and Project Management" />]() | [<img src="https://github.com/user-attachments/assets/84bb8c95-7ea3-4d94-b2ef-f3a296fbc0e2" width="200" alt="Technical Documentation" />]() |
+| [<img src="https://github.com/user-attachments/assets/295da0c5-cac9-45d3-85cb-8ce18fb53699" width="200" alt="Documentation for Users, Artists and Coordinators" />](https://github.com/quadproduction/quadpype/wiki/06-%E2%80%90-Usage-Guides) | [<img src="https://github.com/user-attachments/assets/4d01e129-a287-4f42-8a78-19001a68eff2" width="200" alt="Global Configuration and Project Management" />](https://github.com/quadproduction/quadpype/wiki/03-%E2%80%90-Global-Configuration) | [<img src="https://github.com/user-attachments/assets/84bb8c95-7ea3-4d94-b2ef-f3a296fbc0e2" width="200" alt="Technical Documentation" />](https://github.com/quadproduction/quadpype/wiki/07-%E2%80%90-Development) |
 
 </div>
 
