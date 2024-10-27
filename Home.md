@@ -3,7 +3,7 @@
 
 # Welcome to the QuadPype Documentation
 
-**QuadPype** is an open source comprehensive solution designed to streamline and structure studio workflows for all kind of productions (2D, 3D, VFX, …). Whether you're an artist, developer, or project manager, QuadPype provides the tools you need to simplify and enhance digital content creation.
+**QuadPype** is an open source comprehensive solution designed to streamline and structure studio workflows for all kind of productions (2D, 3D, VFX, …). Whether you're an artist, developer, or project manager, **QuadPype** provides the tools you need to simplify and enhance digital content creation.
 
 ---
 
